@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Quiz App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Critical Thinking Quiz Challenge</h1>
+            <div class="quiz-info">
+                <span id="question-counter">Question 1 of 10</span>
+                <span id="score">Score: 0</span>
+            </div>
+        </header>
+
+        <main>
+            <!-- Start Screen -->
+            <div id="start-screen" class="screen active">
+                <h2>“Welcome, brave challenger! Your brain is about to get a workout. Ready to prove your genius?”!</h2>
+                <p>Test your knowledge with 10 challenging questions.</p>
+                <div class="quiz-rules">
+                    <h3>Rules:</h3>
+                    <ul>
+                        <li>Each question has 4 multiple choice answers</li>
+                        <li>You get 1 point for each correct answer</li>
+                        <li>No time limit - take your time!</li>
+                        <li>You can't go back to previous questions</li>
+                    </ul>
+                </div>
+                <button id="start-btn" class="btn btn-primary">Start Quiz</button>
+            </div>
+
+            <!-- Quiz Screen -->
+            <div id="quiz-screen" class="screen">
+                <div class="progress-bar">
+                    <div id="progress" class="progress-fill"></div>
+                </div>
+                
+                <div class="question-container">
+                    <h2 id="question-text">Question will appear here</h2>
+                    <div id="answer-options" class="answer-options">
+                    </div>
+                </div>
+
+                <div class="quiz-controls">
+                    <button id="next-btn" class="btn btn-primary" disabled>Next Question</button>
+                </div>
+            </div>
+
+            <!-- Results Screen -->
+            <div id="results-screen" class="screen">
+                <div class="results-container">
+                    <h2>Quiz Complete!</h2>
+                    <div class="score-display">
+                        <div class="final-score">
+                            <span id="final-score">0</span>
+                            <span class="score-total">/ 10</span>
+                        </div>
+                        <div id="score-message" class="score-message"></div>
+                    </div>
+                    
+                    <div class="results-breakdown">
+                        <h3>Your Performance:</h3>
+                        <div class="performance-stats">
+                            <div class="stat">
+                                <span class="stat-label">Correct Answers:</span>
+                                <span id="correct-count">0</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Wrong Answers:</span>
+                                <span id="wrong-count">0</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Accuracy:</span>
+                                <span id="accuracy">0%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="results-actions">
+                        <button id="restart-btn" class="btn btn-primary">Take Quiz Again</button>
+                        <button id="review-btn" class="btn btn-secondary">Review Answers</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Review Screen -->
+            <div id="review-screen" class="screen">
+                <h2>Answer Review</h2>
+                <div id="review-content" class="review-content">
+                </div>
+                <button id="back-to-results" class="btn btn-secondary">Back to Results</button>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
